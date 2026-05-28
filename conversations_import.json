@@ -1,0 +1,62 @@
+[
+  {
+    "id": "conv_001",
+    "orderId": "order_100",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "participantIds": [
+      "user_owner_001",
+      "user_sitter_001"
+    ],
+    "createTime": "2026-03-17 10:35",
+    "schemaVersion": 2
+  },
+  {
+    "id": "conv_002",
+    "orderId": "order_100",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_002",
+    "participantIds": [
+      "user_owner_001",
+      "user_sitter_002"
+    ],
+    "createTime": "2026-03-17 11:08",
+    "schemaVersion": 2
+  },
+  {
+    "id": "conv_003",
+    "orderId": "order_101",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "participantIds": [
+      "user_owner_001",
+      "user_sitter_001"
+    ],
+    "createTime": "2026-03-17 12:10",
+    "schemaVersion": 2
+  },
+  {
+    "id": "conv_004",
+    "orderId": "order_090",
+    "ownerId": "user_owner_002",
+    "sitterId": "user_sitter_001",
+    "participantIds": [
+      "user_owner_002",
+      "user_sitter_001"
+    ],
+    "createTime": "2026-03-01 18:20",
+    "schemaVersion": 2
+  },
+  {
+    "id": "conv_1773759054499_1418",
+    "orderId": "order_102",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "participantIds": [
+      "user_owner_001",
+      "user_sitter_001"
+    ],
+    "createTime": "2026-03-17 14:50",
+    "schemaVersion": 2
+  }
+]

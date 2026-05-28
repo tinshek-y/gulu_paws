@@ -1,0 +1,118 @@
+{
+  "collectionName": "community_posts",
+  "description": "主人社区帖子（公开可见）",
+  "fields": [
+    {
+      "name": "_id",
+      "type": "string",
+      "required": true,
+      "description": "帖子ID（后端生成）"
+    },
+    {
+      "name": "authorId",
+      "type": "string",
+      "required": true,
+      "description": "发帖用户ID"
+    },
+    {
+      "name": "authorName",
+      "type": "string",
+      "required": true,
+      "description": "发帖时用户名快照"
+    },
+    {
+      "name": "authorAvatar",
+      "type": "string",
+      "required": true,
+      "description": "发帖时头像快照"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "description": "标题，可空，最长60"
+    },
+    {
+      "name": "content",
+      "type": "string",
+      "required": true,
+      "description": "正文，最长2000"
+    },
+    {
+      "name": "images",
+      "type": "array<string>",
+      "required": false,
+      "description": "配图（云存储fileID/URL），最多9张"
+    },
+    {
+      "name": "visibility",
+      "type": "string",
+      "required": true,
+      "description": "可见性：PUBLIC"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "required": true,
+      "description": "状态：PUBLISHED/HIDDEN/DELETED"
+    },
+    {
+      "name": "likeCount",
+      "type": "number",
+      "required": true,
+      "description": "点赞数"
+    },
+    {
+      "name": "commentCount",
+      "type": "number",
+      "required": true,
+      "description": "评论数"
+    },
+    {
+      "name": "createTime",
+      "type": "string",
+      "required": true,
+      "description": "创建时间 yyyy-MM-dd HH:mm"
+    },
+    {
+      "name": "updateTime",
+      "type": "string",
+      "required": true,
+      "description": "更新时间 yyyy-MM-dd HH:mm"
+    }
+  ],
+  "indexSuggestions": [
+    {
+      "name": "idx_status_visibility_createTime",
+      "keys": {
+        "status": 1,
+        "visibility": 1,
+        "createTime": -1
+      },
+      "unique": false
+    },
+    {
+      "name": "idx_authorId_createTime",
+      "keys": {
+        "authorId": 1,
+        "createTime": -1
+      },
+      "unique": false
+    }
+  ],
+  "sampleDocument": {
+    "_id": "post_1715330000000_1234",
+    "authorId": "user_001",
+    "authorName": "Yuki",
+    "authorAvatar": "/static/default_avatar.png",
+    "title": "新手猫砂怎么选",
+    "content": "我家是豆腐猫砂和矿砂混用，逐步替换会更稳。",
+    "images": [],
+    "visibility": "PUBLIC",
+    "status": "PUBLISHED",
+    "likeCount": 0,
+    "commentCount": 0,
+    "createTime": "2026-05-10 14:30",
+    "updateTime": "2026-05-10 14:30"
+  }
+}

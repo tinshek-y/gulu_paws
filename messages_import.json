@@ -1,0 +1,110 @@
+[
+  {
+    "id": "msg_001",
+    "conversationId": "conv_001",
+    "orderId": "order_100",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_sitter_001",
+    "senderRole": "SITTER",
+    "content": "?????? 19:00 ??????",
+    "sendTime": "2026-03-17 10:36",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_002",
+    "conversationId": "conv_001",
+    "orderId": "order_100",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_owner_001",
+    "senderRole": "OWNER",
+    "content": "?????????????",
+    "sendTime": "2026-03-17 10:38",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_003",
+    "conversationId": "conv_002",
+    "orderId": "order_100",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_002",
+    "senderId": "user_sitter_002",
+    "senderRole": "SITTER",
+    "content": "?????? 2 ?????????",
+    "sendTime": "2026-03-17 11:09",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_004",
+    "conversationId": "conv_002",
+    "orderId": "order_100",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_002",
+    "senderId": "user_owner_001",
+    "senderRole": "OWNER",
+    "content": "??????????",
+    "sendTime": "2026-03-17 11:12",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_005",
+    "conversationId": "conv_003",
+    "orderId": "order_101",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_owner_001",
+    "senderRole": "OWNER",
+    "content": "??????????????",
+    "sendTime": "2026-03-17 12:11",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_006",
+    "conversationId": "conv_003",
+    "orderId": "order_101",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_sitter_001",
+    "senderRole": "SITTER",
+    "content": "??????? 10 ????",
+    "sendTime": "2026-03-17 12:13",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_007",
+    "conversationId": "conv_004",
+    "orderId": "order_090",
+    "ownerId": "user_owner_002",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_owner_002",
+    "senderRole": "OWNER",
+    "content": "???????????",
+    "sendTime": "2026-03-01 20:50",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_008",
+    "conversationId": "conv_004",
+    "orderId": "order_090",
+    "ownerId": "user_owner_002",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_sitter_001",
+    "senderRole": "SITTER",
+    "content": "???????????????",
+    "sendTime": "2026-03-01 20:55",
+    "schemaVersion": 2
+  },
+  {
+    "id": "msg_1773747222603_3372",
+    "conversationId": "conv_003",
+    "orderId": "order_101",
+    "ownerId": "user_owner_001",
+    "sitterId": "user_sitter_001",
+    "senderId": "user_owner_001",
+    "senderRole": "OWNER",
+    "content": "??",
+    "sendTime": "2026-03-17 11:33",
+    "schemaVersion": 2
+  }
+]
